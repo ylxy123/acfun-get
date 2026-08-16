@@ -1,3 +1,5 @@
+
+
 # acfun视频下载工具
 
 *当前版本：1.0.3*
@@ -18,7 +20,7 @@ requests:
 手动安装地址：
 > https://pypi.org/project/acfun-get/
 
-安装成功之后，即可在命令行中输入命令```-h```或```--help```获取帮助信息：
+安装成功之后，即可在命令行中输入命令```acfun-get -h```或```acfun-get --help```获取帮助信息：
 
 >   $ acfun-get  --help
 >
@@ -85,4 +87,3 @@ requests:
     >     -p, --path TEXT  视频下载路径  [default: E:\Desktop\ylxy]  
     >     -h, --help       Show this message and exit.  
     >
-    >   
